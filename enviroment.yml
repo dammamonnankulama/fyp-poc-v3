@@ -1,0 +1,7 @@
+name: accident-severity-poc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+prefix: /usr/local/Caskroom/miniforge/base/envs/accident-severity-poc

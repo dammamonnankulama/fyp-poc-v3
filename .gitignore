@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+*.py[cod]
+__pycache__/
+
+# Conda
+.conda/
+.conda-env/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Generated outputs
+reports/generated/
+data/processed/
+
+# Large or private raw datasets
+data/raw/
