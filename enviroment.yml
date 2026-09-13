@@ -4,4 +4,5 @@ channels:
 dependencies:
   - python=3.11
   - pip
+  - streamlit
 prefix: /usr/local/Caskroom/miniforge/base/envs/accident-severity-poc
