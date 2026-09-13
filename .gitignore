@@ -31,3 +31,6 @@ data/processed/
 
 # Large or private raw datasets
 data/raw/
+
+# Trained model artifacts
+models/*.joblib
