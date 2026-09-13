@@ -1,0 +1,15 @@
+feature_name,code,source_label,display_name,training_row_count,training_percent,is_unknown,is_missing,is_source_anomaly,notes
+accident_area,1,Other,Other,4635,18.54,false,false,false,Observed catch-all source category; not a geographic classification.
+accident_area,2,Office areas,Office areas,4281,17.12,false,false,false,Observed source category.
+accident_area,3,Residential areas,Residential areas,2922,11.69,false,false,false,Observed source category.
+accident_area,4,Recreational areas,Recreational areas,2020,8.08,false,false,false,Observed source category.
+accident_area,5,Church areas,Church areas,1901,7.60,false,false,false,Observed source category.
+accident_area,6,Industrial areas,Industrial areas,1344,5.38,false,false,false,Observed source category.
+accident_area,7,School areas,School areas,1220,4.88,false,false,false,Observed source category.
+accident_area,8,Outside rural areas,Outside rural areas,1098,4.39,false,false,false,Observed source category.
+accident_area,9,Hospital areas,Hospital areas,969,3.88,false,false,false,Observed source category.
+accident_area,10,Market areas,Market areas,909,3.64,false,false,false,Observed source category.
+accident_area,11,Unknown,Unknown,887,3.55,true,false,false,Observed unknown source category; retain as unknown.
+accident_area,12,Rural village areas,Rural village areas,868,3.47,false,false,false,Observed source category.
+accident_area,13,Rural village areasOffice areas,Rural village areas / Office areas,812,3.25,false,false,true,Malformed concatenated source label; preserve for training reproducibility and review before production use.
+accident_area,0,,Missing,1134,4.54,false,true,false,Observed missing source value; reserved code for missing or unavailable application input.

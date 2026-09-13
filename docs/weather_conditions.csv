@@ -1,0 +1,11 @@
+feature_name,code,source_label,display_name,training_row_count,training_percent,is_unknown,is_missing,notes
+weather_conditions,1,Normal,Normal,11521,46.08,false,false,Observed source category; code is an identifier and is not ordinal.
+weather_conditions,2,Raining,Rainy,2784,11.14,false,false,Application display label is Rainy; source label is preserved as Raining.
+weather_conditions,3,Raining and Windy,Rainy and windy,1479,5.92,false,false,Observed source category; code is an identifier and is not ordinal.
+weather_conditions,4,Windy,Windy,1480,5.92,false,false,Observed source category; code is an identifier and is not ordinal.
+weather_conditions,5,Snow,Snow,1469,5.88,false,false,Observed source category; code is an identifier and is not ordinal.
+weather_conditions,6,Cloudy,Cloudy,1447,5.79,false,false,Observed source category; code is an identifier and is not ordinal.
+weather_conditions,7,Fog or mist,Fog or mist,1388,5.55,false,false,Observed source category; code is an identifier and is not ordinal.
+weather_conditions,8,Other,Other,1696,6.78,false,false,Observed catch-all source category; not a legal or meteorological classification.
+weather_conditions,9,Unknown,Unknown,1736,6.94,true,false,Observed unknown source category; retain as unknown.
+weather_conditions,0,,Missing,0,0.00,false,true,Reserved for missing or unavailable application input; not observed in the RTA weather field.

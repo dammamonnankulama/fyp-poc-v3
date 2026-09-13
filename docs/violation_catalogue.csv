@@ -1,0 +1,21 @@
+violation_code,source_label,display_name,category,is_ambiguous,notes
+no_distancing,No distancing,No distancing,following_distance,false,Source dataset category; not a legal determination.
+changing_lane_right,Changing lane to the right,Changing lane to the right,lane_change,false,Dataset cause label; not a legal determination. Confirm the local rule and road context before mapping to a Sri Lankan offence.
+changing_lane_left,Changing lane to the left,Changing lane to the left,lane_change,false,Dataset cause label; not a legal determination. Confirm the local rule and road context before mapping to a Sri Lankan offence.
+driving_carelessly,Driving carelessly,Driving carelessly,driver_behaviour,false,Source dataset category; not a legal determination.
+no_priority_vehicle,No priority to vehicle,No priority to vehicle,right_of_way,false,Source dataset category; not a legal determination.
+moving_backward,Moving Backward,Moving backward,reversing_manoeuvre,false,Dataset cause label; not a legal determination. Confirm the local rule and road context before mapping to a Sri Lankan offence.
+no_priority_pedestrian,No priority to pedestrian,No priority to pedestrian,right_of_way,false,Source dataset category; not a legal determination.
+other,Other,Other,other_or_unknown,true,Unspecified source category; retain as ambiguous.
+overtaking,Overtaking,Overtaking,overtaking_manoeuvre,false,Dataset cause label; not a legal determination. Sri Lankan legal treatment depends on the manoeuvre and road context.
+driving_under_influence_drugs,Driving under the influence of drugs,Driving under the influence of drugs,impaired_driving,false,Source dataset category; not a legal determination.
+driving_to_left,Driving to the left,Driving to the left,lane_position,true,Dataset cause label with insufficient context; left-side driving is not itself a Sri Lankan offence. Do not map directly to a violation.
+getting_off_vehicle_improperly,Getting off the vehicle improperly,Getting off the vehicle improperly,passenger_behaviour,true,Passenger-safety cause label; not necessarily a traffic offence. Confirm the local legal meaning before mapping.
+driving_at_high_speed,Driving at high speed,Driving at high speed,speeding,false,Dataset cause label; not a legal determination. Sri Lankan speeding thresholds and offence wording must come from the current law or gazetted schedule.
+overturning,Overturning,Overturning,outcome_like,true,Outcome-like source category rather than a specific violation; retain as an ambiguous model feature.
+turnover,Turnover,Turnover,outcome_like,true,Outcome-like source category rather than a specific violation; retain as an ambiguous model feature.
+overloading,Overloading,Overloading,vehicle_load,false,Dataset cause label; not a legal determination. Confirm the applicable vehicle and load rule before mapping to a Sri Lankan offence.
+improper_parking,Improper parking,Improper parking,parking,false,Source dataset category; not a legal determination.
+drunk_driving,Drunk driving,Drunk driving,impaired_driving,false,Source dataset category; not a legal determination.
+overspeed,Overspeed,Overspeed,speeding,false,Dataset cause label; not a legal determination. Sri Lankan speeding thresholds and offence wording must come from the current law or gazetted schedule.
+unknown,Unknown,Unknown,other_or_unknown,true,Unknown source category; retain as ambiguous.

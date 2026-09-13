@@ -1,0 +1,6 @@
+feature_name,code,source_label,display_name,training_row_count,training_percent,is_unknown,is_missing,notes
+light_conditions,1,Daylight,Daylight,11904,47.62,false,false,Observed source category; code is an identifier and is not ordinal.
+light_conditions,2,Darkness - lights lit,Darkness with lights lit,6537,26.15,false,false,Observed source category; code is an identifier and is not ordinal.
+light_conditions,3,Darkness - lights unlit,Darkness with lights unlit,3113,12.45,false,false,Observed source category; code is an identifier and is not ordinal.
+light_conditions,4,Darkness - no lighting,Darkness with no lighting,3446,13.78,false,false,Observed source category; code is an identifier and is not ordinal.
+light_conditions,0,,Missing,0,0.00,false,true,Reserved for missing or unavailable application input; not observed in the RTA light field.
