@@ -1,0 +1,95 @@
+{
+  "model_id": "model_1",
+  "candidate": "tuned_random_forest_calibrated_isotonic",
+  "target": "severity",
+  "labels": [
+    "Slight",
+    "Serious",
+    "Fatal"
+  ],
+  "feature_order": [
+    "violation_code",
+    "age_band_of_driver",
+    "type_of_vehicle",
+    "weather_conditions",
+    "light_conditions",
+    "accident_area",
+    "day_of_week",
+    "driving_experience",
+    "hour",
+    "time_of_day"
+  ],
+  "categorical_features": [
+    "violation_code",
+    "age_band_of_driver",
+    "type_of_vehicle",
+    "weather_conditions",
+    "light_conditions",
+    "accident_area",
+    "day_of_week",
+    "time_of_day",
+    "driving_experience"
+  ],
+  "numeric_features": [
+    "hour"
+  ],
+  "split_policy": "stratified 80/20 train/test split",
+  "random_state": 42,
+  "training_rows": 25000,
+  "evaluation_rows": 5000,
+  "evaluation_metrics": {
+    "accuracy": 0.5398,
+    "balanced_accuracy": 0.43765308556355526,
+    "macro_f1": 0.3165014663674514,
+    "serious_recall": 0.23728813559322035,
+    "fatal_recall": 0.484375,
+    "fatal_precision": 0.029053420805998126,
+    "log_loss": 0.46975862530461543,
+    "multiclass_brier": 0.2639609631850712,
+    "serious_threshold": 0.15,
+    "fatal_threshold": 0.02
+  },
+  "uncalibrated_evaluation_metrics": {
+    "accuracy": 0.7406,
+    "balanced_accuracy": 0.4001071181362881,
+    "macro_f1": 0.3915671452061254,
+    "serious_recall": 0.1864406779661017,
+    "fatal_recall": 0.171875,
+    "fatal_precision": 0.125
+  },
+  "hyperparameters": {
+    "n_estimators": 250,
+    "class_weight": "balanced",
+    "max_depth": null,
+    "min_samples_leaf": 3,
+    "n_jobs": -1
+  },
+  "preprocessing": {
+    "categorical_imputation": "constant: Missing",
+    "categorical_encoding": "one-hot with handle_unknown=ignore",
+    "numeric_imputation": "median",
+    "numeric_scaling": "standard scaler"
+  },
+  "calibration_status": "calibrated_with_threshold_policy",
+  "calibration_method": "isotonic",
+  "calibration_cv_folds": 3,
+  "calibration_selection_metric": "internal validation Macro F1, then balanced accuracy, then log loss",
+  "calibration_validation_rows": 4000,
+  "decision_policy": {
+    "type": "class_probability_thresholds",
+    "priority": [
+      "Fatal",
+      "Serious",
+      "Slight"
+    ],
+    "serious_threshold": 0.15,
+    "fatal_threshold": 0.02
+  },
+  "probability_class_order": [
+    "Fatal",
+    "Serious",
+    "Slight"
+  ],
+  "source_dataset": "data/processed/rta_cleaned.csv",
+  "pipeline_artifact": "models/model_1_random_forest.joblib"
+}

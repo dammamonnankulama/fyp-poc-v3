@@ -1,0 +1,4 @@
+model,accuracy,balanced_accuracy,macro_f1,serious_recall,fatal_recall,fatal_precision,cv_macro_f1,best_params
+Tuned Logistic Regression,0.403,0.39463428836008535,0.27001566871891136,0.3135593220338983,0.453125,0.018447837150127225,0.26193712574037276,{'classifier__C': 0.1}
+Tuned Random Forest,0.7406,0.4001071181362881,0.3915671452061254,0.1864406779661017,0.171875,0.125,0.3596721555336307,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 3}"
+Tuned XGBoost,0.6524,0.3927429480977859,0.35765990394592745,0.3036723163841808,0.15625,0.04524886877828054,0.35173270779419824,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 6}"
